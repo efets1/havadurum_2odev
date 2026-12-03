@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Hava Durumu</string>
+    <string name="loading_weather">Hava durumu yükleniyor...</string>
+    <string name="no_data">--</string>
+    <string name="temperature_value">%1$.0f°C</string>
+    <string name="humidity_value">%%%1$d</string>
+    <string name="wind_value">%1$.1f km/sa</string>
+    <string name="updated_at">Veri zamanı: %1$s (Türkiye saati)</string>
+    <string name="city_http_error">Şehir araması başarısız (HTTP %1$d)</string>
+    <string name="city_not_found">Şehir bulunamadı.</string>
+    <string name="weather_http_error">Hava durumu alınamadı (HTTP %1$d)</string>
+    <string name="weather_not_found">Hava durumu verisi alınamadı.</string>
+    <string name="weather_loaded">Hava durumu güncellendi.</string>
+    <string name="network_error">İnternet bağlantısı hatası.</string>
+    <string name="invalid_response">Geçersiz yanıt alındı.</string>
+    <string name="btn_refresh">Yenile</string>
+    <string name="btn_search">Ara</string>
+    <string name="search_hint">Şehir adı girin (örn. İstanbul)</string>
+    <string name="empty_city_error">Lütfen bir şehir adı girin.</string>
+    <string name="forecast_title">5 Günlük Tahmin</string>
+    <string name="temp_range_format">%1$.0f°C / %2$.0f°C</string>
+    <string name="attribution">Veriler Open-Meteo tarafından sağlanmaktadır.</string>
+    <string name="humidity_label">Nem</string>
+    <string name="wind_label">Rüzgâr</string>
+</resources>
